@@ -1,6 +1,96 @@
 [
  {
   "source": "한겨레",
+  "title": "구독자 92만 ‘머니그라피’, 민희진 출연 방송 통째로 폐지…“사업적 관계 고려”",
+  "url": "https://www.hani.co.kr/arti/culture/culture_general/1290653.html",
+  "publishedAt": "2026-12-05T02:43:09.894Z",
+  "summary": "",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "조선일보",
+  "title": "‘원광보건대 학력 누락’ 한준호, 중수청에 고발당해…공무집행방해 혐의",
+  "url": "https://www.chosun.com/national/court_law/2026/12/05/FPWHWAZRR5AJPCPUKQ2V3N2SBY/",
+  "publishedAt": "2026-12-05T02:40:29.000Z",
+  "summary": "한준호 행정안전부 장관 후보자가 인사 청문 요청안에 원광보건대 졸업 사실을 누락한 것과 관련해 5일 중대범죄수사청에 고발됐다.",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "연합뉴스",
+  "title": "美텍사스서 또 ICE 총격…한낮 쇼핑센터 발포로 남성 1명 중상",
+  "url": "https://www.yna.co.kr/view/AKR20261205029600075",
+  "publishedAt": "2026-12-05T02:39:38.000Z",
+  "summary": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 미국 텍사스주(州)에서 또다시 이민 단속 요원이 이민자에게 총격을 가하는 사건이 벌어졌다.",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "조선일보",
+  "title": "거제 캠핑장에서 SUV가 어린이 3명 치어… 1명 심정지",
+  "url": "https://www.chosun.com/national/national_general/2026/12/05/OIRWGUBMTRFEPO6X7Y5V2XJPRI/",
+  "publishedAt": "2026-12-05T02:38:27.000Z",
+  "summary": "경남 거제시의 한 캠핑장에서 차량에 치인 어린이 1명이 심정지 상태로 병원에 이송됐다.",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "연합뉴스",
+  "title": "부산 이스포츠 발전 방안과 비전은…시티 포럼 개최",
+  "url": "https://www.yna.co.kr/view/AKR20261205029700051",
+  "publishedAt": "2026-12-05T02:37:13.000Z",
+  "summary": "(부산=연합뉴스) 오수희 기자 = 국제이스포츠연맹이 주최하고 부산시가 후원하는 &apos;2026 부산 이(e)스포츠 시티 포럼(Busan Esports...",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "동아일보",
+  "title": "전현무, 투자 실패 고백 “에너지 ETF 투자했다 어마어마한 손실”",
+  "url": "https://www.donga.com/news/Entertainment/article/all/20261205/135147714/1",
+  "publishedAt": "2026-12-05T02:35:22.000Z",
+  "summary": "방송인 전현무가 에너지 관련 ETF 투자로 큰 손실을 봤다고 털어놨다.5일 첫 방송되는 SBS ‘스파크업(Spark-Up): 모두의 에너지’는 대한민국 최초 에너지 창업 서바이벌 프로그램이다. 전현무와 미미미누가 …",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "매일경제",
+  "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
+  "url": "https://www.mk.co.kr/news/stock/12226831",
+  "publishedAt": "2026-12-05T02:30:56.000Z",
+  "summary": "6일부터 야간거래 도입…하루 23시간 거래미국 주요 증권거래소들이 야간거래를 전격 도입하면서 미국 주식시장 거래 시간이 하루 23시간으로 대폭 늘어난다. 한국 투자자들도 밤잠을 설..",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "SBS 뉴스",
+  "title": "라이터를 전동차 의자에 '슥'…시민이 제지하자",
+  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878942&plink=RSSLINK&cooper=RSSREADER",
+  "publishedAt": "2026-12-05T02:29:44.000Z",
+  "summary": "&#9650; 부산 동래경찰서부산 동래경찰서는 운행 중인 도시철도 객실에 불을 지르려 한 혐의로 20대 남성 A 씨를 붙잡아 조사하고 있습니다.…",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "매일경제",
+  "title": "사망 50년 후에도 계속 돈이 ‘착착’…추리소설 여왕의 저작권 사업",
+  "url": "https://www.mk.co.kr/news/world/12226827",
+  "publishedAt": "2026-12-05T02:24:44.000Z",
+  "summary": "애거사 크리스티 사망 50주기 판권관리社 작년 매출 45% 증가 세전이익률 60%…배당금도 급증 저작권 만료 앞두고 사업 다각화영국의 추리소설 작가 애거사 크리스티가 세상을 떠난 ..",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "경향신문",
+  "title": "“AI로 수학 빼고 전 과목 1등급”…‘내신냥이’ 부정행위 주장에 경찰 수사",
+  "url": "https://www.khan.co.kr/article/202612051043001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+  "publishedAt": "2026-12-05T01:43:00.000Z",
+  "summary": "온라인 커뮤니티에 게재된 이른바 ‘내신냥이’의 고교 내신시험 부정행위 인증 게시글에 첨부된 초소형 카메라 장비 사진.인공지능(AI)을 이용해 고등학교 내신시험에서 부정행위를 했다는 온라인 게시글이 올라와 경찰이 수…",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "한겨레",
   "title": "러 ‘핵무기 심장부’ 사로프 핵센터서 화재…직원 5명 사망",
   "url": "https://www.hani.co.kr/arti/international/international_general/1290624.html",
   "publishedAt": "2026-12-04T10:28:09.926Z",
@@ -446,96 +536,6 @@
   "url": "https://www.hani.co.kr/arti/english_edition/e_entertainment/1289565.html",
   "publishedAt": "2026-11-29T01:44:31.773Z",
   "summary": "",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "경향신문",
-  "title": "인천시, 올겨울 ‘눈 내리기 3시간 전 제설’로 시민 안전 지킨다",
-  "url": "https://www.khan.co.kr/article/202611291042001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-  "publishedAt": "2026-11-29T01:42:00.000Z",
-  "summary": "인천 제설장비가 눈이 내리면 언제든 출동할 수 있도록 정비가 완료됐다. 인천시 제공인천시가 올겨울 선제적인 제설로 시민 안전과 원활한 도로 통행 확보에 나선다.인천시는 오는 12월부터 내년 3월 15일까지 겨울철 …",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "연합뉴스",
-  "title": "日여당, 셋째 출산부터 8천만원 지급 제안…'무상 출산'도 추진",
-  "url": "https://www.yna.co.kr/view/AKR20261129022100073",
-  "publishedAt": "2026-11-29T01:40:48.000Z",
-  "summary": "(도쿄=연합뉴스) 조성미 특파원 = 일본 집권 자민당이 자녀를 세 명 이상 낳는 가정에 셋째 자녀부터 지원금 1천만엔(약 8천360만원)을 주는...",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "매일경제",
-  "title": "“법사위, 상원처럼 군림” vs “밀린 법안 없어…허위사실 유포 말라”",
-  "url": "https://www.mk.co.kr/news/politics/12220846",
-  "publishedAt": "2026-11-29T01:38:44.000Z",
-  "summary": "민주당 서울 중진 박홍근·서영교 법사위 파행 이어 주말 SNS 설전 ‘중랑 4선·19대 동기’ 정면충돌 여권 내 ‘법사위 기능 개편‘ 논쟁확전국회 법제사법위원회 전체회의에서 공개 ..",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "연합뉴스",
-  "title": "행안장관 \"인천 대초지도 인근 선박 충돌사고 신속 인명구조\"",
-  "url": "https://www.yna.co.kr/view/AKR20261129022400530",
-  "publishedAt": "2026-11-29T01:36:45.000Z",
-  "summary": "(서울=연합뉴스) 양정우 기자 = 윤호중 행정안전부 장관은 29일 인천 옹진군 대초지도 인근 해상에서 발생한 성진 21호(부선)와 민성 2호(어...",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "조선일보",
-  "title": "차강윤, 북한 아이돌 되나..'빌보드 특수 공작원' 주연 \"긍정 검토중\"[공식]",
-  "url": "https://www.chosun.com/entertainments/broadcast/2026/11/29/MVSDGZBUMM4WCMTDME3WKNRXHA/",
-  "publishedAt": "2026-11-29T01:34:00.000Z",
-  "summary": "[OSEN=김나연 기자] 배우 차강윤이 북한 공작원 출신 아이돌로 변신할까.29일 차강윤 소속사 바이브 액터스 측은 OSEN에 \"차강윤이 '빌보드 특수 공작원' 출연을 긍정 검토 중\"이라는 입장을 전했다.'빌보드 …",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "조선일보",
-  "title": "\"마음 비웠었는데...\" '미녀스타' 정수빈 시대 활짝, 또 다시 '여제' 김가영 잡았다!...48일 만에 시즌 2승 달성 '시즌 랭킹 1위 등극'",
-  "url": "https://www.chosun.com/sports/sports_general/2026/11/29/MEYTEZTGMU4WIN3EG4ZTKMRTMU/",
-  "publishedAt": "2026-11-29T01:33:44.000Z",
-  "summary": "[스포츠조선 박찬준 기자]이제는 외모보다 샷이 더 빛난다. '미녀스타' 정수빈(27·NH농협카드)이 또 다시 정상에 섰다. 무엇보다 '여제' 김가영(하나카드)를 꺾고 차지한 챔피언 타이틀이라는 점에서 의미가 크다.…",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "매일경제",
-  "title": "“과 선배가 입교하라는데, 어쩌죠”…대학가 덮친 포교 논쟁",
-  "url": "https://www.mk.co.kr/news/society/12220845",
-  "publishedAt": "2026-11-29T01:27:53.000Z",
-  "summary": "중앙대서 터진 포교 논란 “종교 거절 자유” vs “강압적 포교 안 해” 20대 4명 중 3명은 종교 없어 “기본권 조화롭게 보장해야”대학 캠퍼스가 ‘종교 포교’를 둘러싼 논쟁으로..",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "SBS 뉴스",
-  "title": "천장서 침대가 내려온다?…'버튼 하나'로 놀라운 변신",
-  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868017&plink=RSSLINK&cooper=RSSREADER",
-  "publishedAt": "2026-11-29T01:21:00.000Z",
-  "summary": "집값이 오르면서 더 넓은 집으로 이사 가기가 갈수록 어려워지자, 작은 집이라도 극한까지 활용하자는 기술이 개발되고 있습니다.천장에서 침대가 내려…",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "한겨레",
-  "title": "정은경 복지장관, ‘AI 시험 부정 대책’ 첫 적용된 보건의료국시 현장 점검",
-  "url": "https://www.hani.co.kr/arti/society/rights/1289525.html",
-  "publishedAt": "2026-11-28T02:59:26.299Z",
-  "summary": "",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "SBS 뉴스",
-  "title": "김정은 추가 방중설에…국정원 \"여러 동향 주시 중\"",
-  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867780&plink=RSSLINK&cooper=RSSREADER",
-  "publishedAt": "2026-11-28T02:55:01.000Z",
-  "summary": "&#9650; 김정은 북한 국무위원장과 시진핑 중국 국가주석국가정보원이 김정은 북한 국무위원장의 추가 방중 가능성에 대해 &#34;여러 동향을 …",
   "summaryLang": "ko",
   "analysis": null
  }
