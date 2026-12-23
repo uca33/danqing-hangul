@@ -1,6 +1,96 @@
 [
  {
   "source": "한겨레",
+  "title": "사탕에 숨겨 마약성 의약품 5천정 밀반입한 10대·20대 붙잡혀",
+  "url": "https://www.hani.co.kr/arti/economy/economy_general/1293274.html",
+  "publishedAt": "2026-12-23T00:52:07.581Z",
+  "summary": "",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "동아일보",
+  "title": "스트레이 키즈 리노, 1월 19일 솔로 출격…한가인 지원사격",
+  "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252759/1",
+  "publishedAt": "2026-12-23T00:51:05.000Z",
+  "summary": "그룹 스트레이 키즈 리노가 내년 1월 솔로 가수로 데뷔한다.23일 소속사 JYP엔터테인먼트(035900)에 따르면 리노의 첫 스페셜 솔로 앨범 ‘노’(KNOW)는 오는 2027년 1월 19일 오후 2시 각종 음원 …",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "매일경제",
+  "title": "엔카 “16분 만에 팔리기도”…기아 카니발, 국산 중고차 거래량 1위",
+  "url": "https://www.mk.co.kr/news/business/12241011",
+  "publishedAt": "2026-12-23T00:46:17.000Z",
+  "summary": "올해 엔카에서 가장 많이 팔린 국산 중고차는 기아 4세대 카니발로 나타났다. 수입 중고차 시장에서는 메르세데스-벤츠 E클래스가 1위를 차지했다. 중고차 거래 플랫폼 엔카는 23일 ..",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "조선일보",
+  "title": "LG이노텍, 무게 12g 우주용 카메라 모듈 성능 입증…지구 촬영 성공",
+  "url": "https://www.chosun.com/economy/tech_it/2026/12/23/T467FA3JC5DPTAXUAO6SICV2RA/",
+  "publishedAt": "2026-12-23T00:45:14.000Z",
+  "summary": "LG이노텍이 우주용 카메라 모듈의 성능을 입증하며 스마트폰과 차량, 로봇을 넘어 우주 분야로 사업 영역을 확대한다. 모듈은 촬영에 필요한 부품을 하나로 결합한 장치를 뜻한다.",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "매일경제",
+  "title": "“대전의 엔비디아”…대만도 주목한 성심당 ‘딸기시루’ 열풍",
+  "url": "https://www.mk.co.kr/news/society/12241010",
+  "publishedAt": "2026-12-23T00:44:16.000Z",
+  "summary": "구매대행 수수료 15만원 사례 보도 대형 딸기시루 2.3㎏ 4만9000원 지난해 크리스마스 대기 행렬 200m대전의 유명 빵집 성심당이 크리스마스를 앞두고 국내외에서 화제를 모으고..",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "조선일보",
+  "title": "'바람의 증손자' 고우석子 태현, 태어난 지 36개월 만에 야구 배트 잡았다('슈돌')",
+  "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/HBQTGYRYGVQTONRWMY3DGMBQHA/",
+  "publishedAt": "2026-12-23T00:43:08.000Z",
+  "summary": "[스포츠조선 안소윤 기자] '슈퍼맨이 돌아왔다'에서 '바람의 증손자' 태현이 야구 배트를 잡는다. 23일 방송되는 KBS2 '슈퍼맨이 돌아왔다'(이하 '슈돌') 648화는 '12월의 달콤한 기적' 편으로, MC 김…",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "경향신문",
+  "title": "‘교직원 피살’ 세종시 학교, 외부인 출입 전면 통제···금속탐지기·112 비상벨 설치",
+  "url": "https://www.khan.co.kr/article/202612230943001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+  "publishedAt": "2026-12-23T00:43:00.000Z",
+  "summary": "세종교육청·세종시·세종경찰청, 학교안전 강화 대책 마련내년 상반기 방문 사전예약제 전면 시행···보안인력 확충도 추진세종시교육청 전경. 강정의 기자세종시 한 중학교에서 외부인이 침입해 교직원을 살해한 사건을 계기로…",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "SBS 뉴스",
+  "title": "'스페이스X' 항공우주 새 역사 썼다…사상 첫 '더블 캐치' 성공",
+  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905866&plink=RSSLINK&cooper=RSSREADER",
+  "publishedAt": "2026-12-23T00:40:36.000Z",
+  "summary": "&#9650; 스페이스X 스타십스페이스X가 항공우주 역사상 처음으로 우주선 1단과 2단을 모두 회수하는 더블 캐치에 성공하며 로켓 완전 재사용의…",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "연합뉴스",
+  "title": "대학생 아이디어에 식품데이터를 더하다…식품진흥원 경진대회",
+  "url": "https://www.yna.co.kr/view/AKR20261223043200055",
+  "publishedAt": "2026-12-23T00:36:58.000Z",
+  "summary": "(익산=연합뉴스) 김진방 기자 = 한국식품산업클러스터진흥원(이하 식품진흥원)은 대학생 아이디어와 식품 데이터를 접목해 새 제품·서비스 개발 가능...",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "연합뉴스",
+  "title": "'147억원 투표지분류기 입찰비리' 선관위 공무원 2명 구속심사",
+  "url": "https://www.yna.co.kr/view/AKR20261223044400004",
+  "publishedAt": "2026-12-23T00:36:33.000Z",
+  "summary": "(서울=연합뉴스) 정윤주 기자 = 투표지분류기 입찰 과정에서 업체에 특혜를 준 혐의를 받는 선거관리위원회 현직 공무원 2명이 구속 갈림길에 섰다...",
+  "summaryLang": "ko",
+  "analysis": null
+ },
+ {
+  "source": "한겨레",
   "title": "Yonsei students join chorus of calls condemning chief justice’s impeachment",
   "url": "https://www.hani.co.kr/arti/english_edition/e_national/1293100.html",
   "publishedAt": "2026-12-22T02:28:07.714Z",
@@ -445,96 +535,6 @@
   "title": "나경원 “조국은 35일 걸려…한준호 반드시 사퇴시켜야”",
   "url": "https://www.hani.co.kr/arti/politics/politics_general/1292405.html",
   "publishedAt": "2026-12-17T01:39:10.656Z",
-  "summary": "",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "SBS 뉴스",
-  "title": "'스마트기기 활용' 수능 부정행위 6명, 10년간 응시자격 박탈",
-  "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897326&plink=RSSLINK&cooper=RSSREADER",
-  "publishedAt": "2026-12-17T01:38:06.000Z",
-  "summary": "&#9650; 2027학년도 대학수학능력시험이 치러진 지난달 19일 세종시 새롬고등학교 시험장에서 감독관이 스마트폰 등 전자기기를 수거하고 있다…",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "동아일보",
-  "title": "“엄마 좋아해요” 먼저 안아주던 29세 아들…6명에 새 생명 주고 떠나",
-  "url": "https://www.donga.com/news/Society/article/all/20261217/135216907/2",
-  "publishedAt": "2026-12-17T01:37:54.000Z",
-  "summary": "어린 시절부터 중증 지적장애로 의사소통에 어려움을 겪으면서도 “엄마 좋아해요”라며 어머니에게 먼저 다가가 안아주던 29세 청년이 생의 마지막 순간 6명에게 새 생명을 선물하고 세상을 떠났다.17일 한국장기조직기증원…",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "매일경제",
-  "title": "삼성전자, 미 텍사스 투자 181조원으로 확대…공장 3곳 추가 건설",
-  "url": "https://www.mk.co.kr/news/business/12236476",
-  "publishedAt": "2026-12-17T01:37:29.000Z",
-  "summary": "삼성전자가 미국 텍사스주 반도체 투자 규모를 최대 1330억달러(약 180조5475억원)로 확대한다. 기존 오스틴·테일러 지역 투자 계획에 더해 테일러에 반도체 생산공장(팹) 3곳..",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "경향신문",
-  "title": "‘스몸비’ 막겠다며 확대한 바닥신호등, 곳곳이 고장···“수리예산도 제대로 편성해야”",
-  "url": "https://www.khan.co.kr/article/202612171037001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-  "publishedAt": "2026-12-17T01:37:00.000Z",
-  "summary": "황희 더불어민주당 의원실 조사 자료7년간 고장 누적 5284건···16.5%는 미조치서울 종로구에 설치된 바닥형 보행신호등 모습. 종로구 제공서울 시내에 바닥형 보행신호등이 늘어나고 있지만, 고장난 시설을 제때 수…",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "매일경제",
-  "title": "올해 착공 목표 미달한 국토부…‘총동원’ 외치면서도 ‘재초환 폐지’엔 선 긋기",
-  "url": "https://www.mk.co.kr/news/realestate/12236475",
-  "publishedAt": "2026-12-17T01:36:50.000Z",
-  "summary": "올해 수도권 주택 착공 실적이 당초 정부 목표치에 크게 못 미칠 것으로 전망되는 가운데 국토교통부가 내년 민간 공급 총동원을 강조하면서도 정작 정비업계의 최대 숙원인 재건축초과이익..",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "연합뉴스",
-  "title": "[테크스냅] LG헬로비전, ESG 평가 5년 연속 종합 A등급",
-  "url": "https://www.yna.co.kr/view/AKR20261217056000017",
-  "publishedAt": "2026-12-17T01:36:00.000Z",
-  "summary": "(서울=연합뉴스) 유현민 기자 = 케이블TV 업계가 지역사회와의 상생 활동을 강화한 공로를 인정받았다.",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "연합뉴스",
-  "title": "'시즌 7승' 이창욱, 2년 연속 KARA 올해의 드라이버상 수상",
-  "url": "https://www.yna.co.kr/view/AKR20261217072900007",
-  "publishedAt": "2026-12-17T01:35:52.000Z",
-  "summary": "(서울=연합뉴스) 이영호 기자 = 2026 오네(O-NE) 슈퍼레이스 챔피언십 토요타 가주 레이싱 6000 클래스에서 2년 연속 드라이버 챔피언...",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "조선일보",
-  "title": "\"하현승 놓쳤으니 무조건 간다\" 대반전, 157km 괴물 고교생 왜 마음 바꿨나",
-  "url": "https://www.chosun.com/sports/world-baseball/2026/12/17/MRSWKMTEGBQTCY3FMNSWCZJTGA/",
-  "publishedAt": "2026-12-17T01:34:06.000Z",
-  "summary": "[스포츠조선 나유리 기자]결국 더이상 배짱을 부릴 수 없는 상황이었나. '괴물 고교생' 오다 쇼키는 왜 마음을 바꿨을까. 17일 '스포츠호치' 등 일본 언론 보도에 따르면, 요미우리 자이언츠의 드래프트 1순위 지명…",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "조선일보",
-  "title": "17일(오늘) 첫 방 ‘미스터트롯4′, 대학부 샛별부터 리치 등 추억 스타 줄줄이 출격",
-  "url": "https://www.chosun.com/culture-life/culture_general/2026/12/17/UBZIDPR6NRE7PGD75WF4W2EYXM/",
-  "publishedAt": "2026-12-17T01:33:42.000Z",
-  "summary": "",
-  "summaryLang": "ko",
-  "analysis": null
- },
- {
-  "source": "한겨레",
-  "title": "총장은 파면, 이사장은 수사 중…뒤숭숭한 경기대",
-  "url": "https://www.hani.co.kr/arti/area/capital/1292332.html",
-  "publishedAt": "2026-12-16T09:22:21.604Z",
   "summary": "",
   "summaryLang": "ko",
   "analysis": null
